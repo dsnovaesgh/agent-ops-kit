@@ -70,6 +70,7 @@ python evals/run_evals.py --runs 3 --scenarios misconfigured
 - [meeting-brief-rag](https://github.com/dsnovaesgh/meeting-brief-rag): meeting briefs from client WhatsApp groups, hybrid retrieval + cited generation
 - [ads-guardrail-engine](https://github.com/dsnovaesgh/ads-guardrail-engine): LLM proposes ad changes, deterministic guardrails decide
 - [pg-health-monitor](https://github.com/dsnovaesgh/pg-health-monitor): read-only Postgres/Supabase health checks, tested against real Postgres
+- [chatwoot-agent-bot](https://github.com/dsnovaesgh/chatwoot-agent-bot): AI agent for Chatwoot inboxes, tested against a real Chatwoot in CI
 
 ## License
 
