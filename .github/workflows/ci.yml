@@ -1,0 +1,19 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[dev]"
+      - run: ruff check .
+      # Offline: CRM, MCP tools, guard hooks, watchdog. The end-to-end evals call the model
+      # (evals/run_evals.py) and run locally; their results are committed in evals/results/.
+      - run: pytest -q
